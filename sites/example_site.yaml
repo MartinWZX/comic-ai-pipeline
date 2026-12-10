@@ -1,0 +1,40 @@
+site_name: "example_manga_site"
+base_url: "https://example.com"
+auth_mode: "none" # none | interactive
+login_url: "https://example.com/login"
+login_required_selector: "form#login-form"
+
+comic_list:
+  url: "https://example.com/comics"
+  item_selector: ".comic-card"
+  title_selector: ".comic-title"
+  link_selector: "a.comic-link"
+  cover_selector: "img.comic-cover"
+  max_comics: 10
+
+comic_detail:
+  title_selector: "h1.comic-title"
+  cover_selector: "img.detail-cover"
+  chapter_item_selector: "ul.chapter-list li"
+  chapter_title_selector: "a.chapter-link"
+  chapter_link_selector: "a.chapter-link"
+  reverse_chapters: false
+
+chapter_reader:
+  pagination_mode: "vertical_scroll" # vertical_scroll | next_page
+  image_selector: ".reader-container img"
+  image_attrs:
+    - "data-src"
+    - "data-original"
+    - "data-lazy-src"
+    - "src"
+  next_page_selector: "button.next-page, a.next-page"
+  exclude_url_patterns:
+    - "banner"
+    - "advert"
+    - "logo"
+    - "avatar"
+  min_image_width: 250
+  scroll_step_px: 800
+  scroll_wait_ms: 400
+  page_timeout_ms: 20000

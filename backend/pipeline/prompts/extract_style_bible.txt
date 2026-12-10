@@ -1,0 +1,8 @@
+请读取以下同一部漫画的样本页面：
+{sample_image_paths}
+
+不要生成图片，请为后续全彩重绘提取一份简洁、固定的角色与画风配色设定（Style & Character Bible），防止不同页之间角色发色、服装色和整体光影发生跳变。严格按 JSON Schema 输出：
+- art_style: 整体上色风格（例如：细腻日系赛璐璐全彩漫画风）
+- lighting_palette: 整体光影与色彩基调
+- characters: 角色数组，每项包含 identifier（外貌特征）、hair_color（固定发色）、eye_color（固定瞳色）、outfit_colors（服装固定配色）
+- environment_notes: 场景背景的统一色调要求

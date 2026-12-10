@@ -1,0 +1,14 @@
+agy_bin: "agy"
+agy_mode: "auto"
+dangerously_skip_permissions: false
+agy_timeout_sec: 300
+page_interval_sec: 10
+request_delay_sec: 1.5
+download_concurrency: 4
+max_aspect_ratio_before_slice: 2.2
+target_slice_aspect_ratio: 1.5
+min_tail_slice_ratio: 0.35
+min_valid_image_dim: 200
+library_dir: "library"
+sessions_dir: "sessions"
+logs_dir: "logs"

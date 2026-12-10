@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ComicStyleBible",
+  "type": "object",
+  "required": ["art_style", "lighting_palette", "characters", "environment_notes"],
+  "additionalProperties": false,
+  "properties": {
+    "art_style": {
+      "type": "string",
+      "description": "Overall full-color rendering style"
+    },
+    "lighting_palette": {
+      "type": "string",
+      "description": "Consistent lighting and color mood"
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["identifier", "hair_color", "eye_color", "outfit_colors"],
+        "additionalProperties": false,
+        "properties": {
+          "identifier": { "type": "string" },
+          "hair_color": { "type": "string" },
+          "eye_color": { "type": "string" },
+          "outfit_colors": { "type": "string" }
+        }
+      }
+    },
+    "environment_notes": {
+      "type": "string",
+      "description": "Background and scene color consistency notes"
+    }
+  }
+}
